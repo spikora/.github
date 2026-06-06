@@ -1,6 +1,6 @@
 # Spikora Neural Research
 
-**Spikora Neural Research** is an open-source research organization focused on spiking neural networks, time-series forecasting, and energy-efficient deep learning.
+**Spikora Neural Research** is an open-source research organization focused on spiking neural networks and energy-efficient deep learning.
 
 Our goal is to make research on third-generation neural networks more reproducible, accessible, and comparable through open-source libraries, benchmark frameworks, and reference implementations.
 
@@ -9,11 +9,9 @@ Our goal is to make research on third-generation neural networks more reproducib
 We are interested in:
 
 * Spiking Neural Networks (SNNs)
-* Time-series forecasting
-* Multivariate forecasting
 * Neuromorphic and energy-efficient deep learning
-* Fourier-domain neural models
 * Reproducible benchmarking and open-source research tools
+* Time Series Forecasting & Computer Vision
 
 ## Main Project
 
@@ -34,7 +32,7 @@ Repository: [SpikingTSF](https://github.com/spikora/SpikingTSF)
 
 Spikora Neural Research is founded and maintained by **Jafar Bakhshaliyev**, a PhD candidate in Computer Science at the University of Hildesheim.
 
-Jafar’s research focuses on spiking neural networks, multivariate time-series forecasting, Fourier-domain neural operators, and energy-efficient deep learning.
+Jafar’s research focuses on spiking neural networks, multivariate time-series forecasting, energy-efficient deep learning, computer vision, and graph neural networks.
 
 * Website: [jafarbakhshaliyev.github.io](https://jafarbakhshaliyev.github.io/)
 * Google Scholar: [Jafar Bakhshaliyev](https://scholar.google.com/citations?user=hOG05K8AAAAJ&hl=en)
